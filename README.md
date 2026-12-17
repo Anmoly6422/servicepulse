@@ -1,24 +1,31 @@
 # ServicePulse
 
-ServicePulse is a service-usage dashboard for exploring 30 days of historical usage across eight normalized services. It presents request volume, recorded errors, weighted error rate, daily request trends, service-level costs, p95 latency observations, and source-data quality notices.
+**[Live Demo](https://servicepulse-anmol-yadav-s-projects.vercel.app/)** · **[View the GitHub repository](https://github.com/Anmoly6422/servicepulse)**
 
-The project uses the supplied JSON dataset as its data source. It does not connect to live services or collect new telemetry.
+ServicePulse is a full-stack service usage analytics dashboard built with Next.js, TypeScript, and interactive data visualizations. It helps users explore 30 days of historical usage across eight normalized services using the supplied JSON dataset. It does not connect to live servers or collect new telemetry.
 
-## Problem and objective
+## Project overview
 
 Service usage measurements are easier to review when request volume, errors, costs, latency observations, and data caveats are available in one place. ServicePulse reads the supplied usage records, validates and aggregates them on the server, and displays the results in a filterable dashboard.
 
-The objective is to make it easy to compare usage by service and date while keeping unusual or missing source values visible.
+The objective is to make it easy to compare usage by service and date while keeping unusual or missing source values visible. The application analyzes historical data; it is not a live monitoring system.
 
 ## Features
 
-- Summary cards for total requests, total errors, weighted error rate, and record count.
-- A daily request trend chart.
+- Service usage analytics across the 30-day dataset.
+- Summary metrics for total requests, total errors, weighted error rate, and number of records.
+- Daily request usage trends.
+- Service-wise breakdown of requests, errors, weighted error rate, recorded cost, and record count.
 - Service and inclusive date-range filters.
-- A service performance table with request totals, error totals, weighted error rate, recorded cost, and record count.
-- The latest eight individual p95 latency observations for the current filters. Values are not averaged together.
-- Data-quality notices for missing p95 measurements, negative cost, exact duplicate candidates, and service-label normalization.
-- Responsive layout, loading, error, and empty-result states.
+- Data-quality warnings for missing p95 values, negative costs, exact duplicate candidates, and service-name normalization.
+- The latest eight individual p95 observations for the current filters. Observations are not averaged together.
+- Responsive layout with loading, error, and empty-result states.
+
+## Screenshot
+
+<!-- Screenshot placeholder: add an actual dashboard screenshot here when one is available. -->
+
+_A dashboard screenshot has not been added yet._
 
 ## Technology stack
 
